@@ -50,7 +50,6 @@
 //       </div>
 //     </div>
 //   );
-// };
 
 // const App = () => {
 //   const [technology, setTechnology] = useState("");
